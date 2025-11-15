@@ -1,0 +1,96 @@
+.gesture-box {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(12px);
+  border-radius: 20px;
+  padding: 2rem;
+  text-align: center;
+  color: #fff;
+  box-shadow: 0 4px 25px rgba(0, 0, 0, 0.3);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  max-width: 720px;
+  margin: 2rem auto;
+  animation: fadeIn 0.8s ease;
+}
+
+.gesture-box h3 {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #ff8dd6;
+  margin-bottom: 1.2rem;
+}
+
+/* Camera area */
+.camera-wrapper {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 0 20px rgba(155, 46, 242, 0.3);
+  transition: 0.3s ease;
+}
+
+.camera-wrapper:hover {
+  box-shadow: 0 0 25px rgba(255, 79, 163, 0.5);
+}
+
+/* Webcam stream */
+.gesture-webcam {
+  border: 2px solid rgba(255, 255, 255, 0.25);
+  border-radius: 16px;
+  width: 640px;
+  height: 480px;
+  background: linear-gradient(145deg, rgba(255, 79, 163, 0.15), rgba(155, 46, 242, 0.15));
+  object-fit: cover;
+  box-shadow: inset 0 0 12px rgba(255, 255, 255, 0.05);
+}
+
+/* Hand detection overlay */
+.gesture-canvas {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 640px;
+  height: 480px;
+  border-radius: 16px;
+  pointer-events: none;
+}
+
+/* Status indicator */
+.gesture-status {
+  margin-top: 1rem;
+  font-size: 1rem;
+  color: #ffbaf0;
+  background: rgba(255, 255, 255, 0.08);
+  padding: 0.6rem 1rem;
+  border-radius: 10px;
+  display: inline-block;
+  box-shadow: 0 0 10px rgba(255, 79, 163, 0.3);
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .gesture-box {
+    padding: 1.5rem;
+  }
+
+  .gesture-webcam,
+  .gesture-canvas {
+    width: 100%;
+    height: auto;
+  }
+}

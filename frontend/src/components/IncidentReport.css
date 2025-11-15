@@ -1,0 +1,80 @@
+.incident-report {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.incident-report h2 {
+  margin-bottom: 20px;
+  color: var(--dark);
+  text-align: center;
+}
+
+.map-wrapper {
+  height: 300px;
+  margin-bottom: 10px;
+}
+
+.location-info {
+  font-size: 0.9rem;
+  color: var(--primary);
+  margin-top: 5px;
+  text-align: center;
+}
+
+.checkbox-group {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 20px 0;
+}
+
+.checkbox-group label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+}
+
+.checkbox-group input[type="checkbox"] {
+  width: auto;
+  margin: 0;
+}
+
+.success-message {
+  text-align: center;
+  padding: 30px;
+}
+
+.success-message h3 {
+  color: var(--success);
+  margin-bottom: 15px;
+}
+
+.success-message p {
+  margin-bottom: 20px;
+  color: #666;
+}
+.report-message {
+  background-color: #e7f8e9;
+  color: #2e7d32;
+  border: 1px solid #a5d6a7;
+  padding: 10px 15px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  font-weight: 500;
+  text-align: center;
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+.report-message.error {
+  background-color: #fdecea;
+  color: #b71c1c;
+  border-color: #f44336;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-5px); }
+  to { opacity: 1; transform: translateY(0); }
+}

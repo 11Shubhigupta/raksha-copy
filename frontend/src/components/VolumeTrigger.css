@@ -1,0 +1,13 @@
+.voice-command {
+  margin: 20px auto;
+  padding: 20px;
+  width: 90%;
+  max-width: 400px;
+  text-align: center;
+  background: #f9f9ff;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.voice-command h3 {
+  color: #2a2a72
